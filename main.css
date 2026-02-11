@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body > header{
+    background-color: #ffffffbb;
+    padding: 16px 0;
+    color: rgb(207, 0, 0);
+}
+
+header .container{
+    display:flex ;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header li {
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-left: 16px;
+}
+
+header li a {
+    color: rgb(207, 0, 0);
+    text-decoration: none;
+}
+
+.container {
+    width: 1366px;
+    margin: 0 auto;
+}
+.articles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.articles article img {
+   /* height: 180px;*/
+   width: 100%;
+}
+
+.articles article {
+    width: 30%;
+}
+
+section{
+    padding: 16px 0px;
+}
+
+section h2,
+.articles article {
+    margin-bottom: 16px;
+}
+
+.articles article h3 {
+    margin-top: 8px;
+    margin-bottom: 8px;
+  
+}
+
+.articles article a {
+    background-color: rgb(76, 76, 163);
+    color: azure;
+    padding: 8px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.articles article a:hover{
+     text-decoration: underline;
+}
+
+.articles article p, 
+.articles article a {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.articles article h3 {
+    font-size:  24px;
+}
+
+section h2 {
+    font-size: 32px;
+}
+
+#sports {
+    background-color: rgb(178, 236, 178);
+}
+
+#sports .articles article a {
+    background-color: #009432;
+}
+
+#economy {
+    background-color: #eeea85;
+}
+
+#economy .articles article a {
+    background-color: #ff9f1a ;
+}
+
+#tecnology {
+    background-color: rgb(160, 165, 165);
+}
+
+#tecnology .articles article a {
+    background-color: #191a1a;
+}
+
+#culture {
+    background-color: #ffffff;
+}
+
+#culture .articles article a {
+    background-color: rgb(97, 75, 85);
+}
